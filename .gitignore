@@ -1,0 +1,100 @@
+# ==============================================================================
+# Git Ignore Configuration
+# Inventory & Stock Management System (Backend Core)
+# ==============================================================================
+
+# --- Java & Build Outputs ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# --- Gradle ---
+.gradle/
+build/
+!src/**/build/
+
+# --- Maven ---
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Node / JavaScript / TypeScript ---
+node_modules/
+dist/
+dist-ssr/
+out/
+.pnp
+.pnp.js
+*.tsbuildinfo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# --- Database & Storage ---
+*.db
+*.sqlite
+*.sqlite3
+*.sql.dump
+
+# --- Environment Variables & Sensitive Credentials ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+!.env.example
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Operating System Files ---
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- IDE & Editor Settings ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.iws
+*.iml
+*.ipr
+.eclipse/
+.metadata/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
